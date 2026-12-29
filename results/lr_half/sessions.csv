@@ -1,0 +1,4 @@
+event_file,first_step,last_step,wall_seconds,compute_seconds
+events.out.tfevents.1798577968.fb02519f87ef.797.1,0,686,3096.313,3085.597
+events.out.tfevents.1798582980.fb02519f87ef.797.2,651,897,1166.428,1162.646
+events.out.tfevents.1798585354.436281bfef92.1795.1,851,1000,770.723,768.38

@@ -1,0 +1,19 @@
+experiment,settings,training_command,mean_reward,SR,delta_reward,delta_SR_pp,training_seconds,grasps,mean_distance_mm,behavior
+baseline,"EXP_NAME = ""baseline""
+NUM_ENVS = 4096
+MAX_ITERS = 1001",,1440.45,10/10,0.0,0,4377.3,10,8.1,"Во всех 10 эпизодах рука захватила куб, подняла его и перенесла к цели."
+max_iters_500,"EXP_NAME = ""max_iters_500""
+NUM_ENVS = 4096
+MAX_ITERS = 500",,1166.14,3/10,-274.3,-70,2283.3,10,109.6,"Куб поднят во всех 10 эпизодах. Три доставки успешны, в шести эпизодах ошибка 55–69 мм, в восьмом — 626 мм."
+qpos_strong,"EXP_NAME = ""qpos_strong""
+NUM_ENVS = 4096
+MAX_ITERS = 1001
+env_cfg.reward_config.scales.robot_target_qpos = 30.0",,4537.88,0/10,3097.43,-100,3953.0,0,368,Рука почти неподвижна в исходной позе. Куб остаётся на поверхности во всех 10 эпизодах.
+box_target_strong,"EXP_NAME = ""box_target_strong""
+NUM_ENVS = 4096
+MAX_ITERS = 1001
+env_cfg.reward_config.scales.box_target = 40.0",,1072.81,0/10,-367.63,-100,4452.7,0,368,Рука опускается к кубу и остаётся рядом. Ни одного подъёма выше 20 см и ни одной успешной доставки.
+lr_half,"EXP_NAME = ""lr_half""
+NUM_ENVS = 4096
+MAX_ITERS = 1001
+cfg_dict[""algorithm""][""learning_rate""] = 0.0005",,1344.29,9/10,-96.16,-10,5033.5,10,15.7,"Куб поднят во всех 10 эпизодах. Девять успешных доставок, в эпизоде 4 расстояние до цели составило 51 мм."

@@ -1,0 +1,11 @@
+episode,reward,grasp,success,distance_mm
+1,1503.2,True,True,6
+2,1583.3,True,True,2
+3,1493.25,True,True,4
+4,1238.33,True,True,35
+5,1549.36,True,True,3
+6,1607.26,True,True,4
+7,1506.82,True,True,8
+8,1446.3,True,True,9
+9,1557.37,True,True,7
+10,1595.94,True,True,3

@@ -210,3 +210,7 @@ __marimo__/
 logs/
 *.mp4
 *.pt
+
+# В отчёт включаем только финальную модель и лог оценки каждого опыта.
+!/results/*/final.pt
+!/results/*/inference.log

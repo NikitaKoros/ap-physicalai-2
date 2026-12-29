@@ -1,0 +1,32 @@
+{
+  "exp_name": "lr_half",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "device": "cuda:0",
+  "resume": "/content/drive/MyDrive/ap-physicalai-2/logs/lr_half/model_850.pt",
+  "save_interval": 50,
+  "seed": 1,
+  "learning_rate": 0.0005,
+  "gripper_box": 4.0,
+  "change": {
+    "learning_rate": 0.0005
+  },
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "playground": "0.1.0",
+    "rsl-rl-lib": "6.1.0"
+  },
+  "start_iteration": 851,
+  "elapsed_seconds": 770.7930199029997
+}
